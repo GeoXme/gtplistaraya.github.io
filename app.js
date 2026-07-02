@@ -139,7 +139,7 @@ function calculatePeriod(fechaPagoStr) {
     const endDateStr = formatDateDMY(fechaPagoStr);
 
     // Subtract 8 days
-    date.setDate(date.getDate() - 7);
+    date.setDate(date.getDate() - 6);
 
     const startYear = date.getFullYear();
     const startMonth = String(date.getMonth() + 1).padStart(2, '0');
