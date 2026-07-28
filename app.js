@@ -1527,8 +1527,6 @@ function renderReceiptHTML(item, containerId) {
                         <div class="perc-value">${sueldoFormatted}</div>
                     </div>
                     <div class="perc-line">
-                        <div class="perc-label">Sueldo Diario</div>
-                        <div class="perc-value">${sDiarioFormatted}</div>
                     </div>
                     <div class="perc-line" style="border-top: 1px transparent; #ffffffff; padding-top: 6px; margin-top: 4px;">
                         <div class="perc-label">Total en Efectivo</div>
