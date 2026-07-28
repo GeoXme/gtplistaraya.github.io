@@ -1281,8 +1281,6 @@ function renderFolioModalDetails(item) {
                 <div class="details-card-section">
                     <h5 class="section-title">Detalles del Pago Semanal</h5>
                     <div class="detail-row">
-                        <span class="detail-label">Sueldo Diario:</span>
-                        <span class="detail-value"><strong>${formatMoney(item.sDiario)}</strong></span>
                     </div>
                     <div class="detail-row">
                         <span class="detail-label">Días Trabajados:</span>
